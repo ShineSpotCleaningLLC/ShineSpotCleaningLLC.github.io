@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shine Spot Cleaning, LLC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Shine Spot Cleaning, LLC</h1>
+    <p>Spotless Service. Modern Results.</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="quote.html">Request Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="join.html">Join Our Team</a>
+</nav>
+
+<section>
+    <h2>Premium Residential Cleaning Services</h2>
+    <p>Modern · Professional · Reliable</p>
+    <a href="booking.html"><button>Book a Cleaning</button></a>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services | Shine Spot Cleaning, LLC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><h1>Our Services</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="quote.html">Request Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="join.html">Join Our Team</a>
+</nav>
+
+<section>
+    <h2>Recurring Maintenance Clean</h2>
+    <p>Weekly · Bi-Weekly · Monthly</p>
+
+    <h3>Included:</h3>
+    <ul>
+        <li>Dusting, vacuuming, mopping, trash removal</li>
+        <li>Bathroom cleaning (showers, toilets, mirrors, countertops)</li>
+        <li>Kitchens (counters, microwave interior, appliances, stovetop, floors)</li>
+        <li>Bedrooms (optional sheet change)</li>
+    </ul>
+
+    <h2>Deep Clean</h2>
+    <ul>
+        <li>All maintenance clean items +</li>
+        <li>Baseboards</li>
+        <li>Light switches & outlets</li>
+        <li>Windowsills</li>
+        <li>Exterior cabinets</li>
+        <li>Door frames</li>
+    </ul>
+
+    <h2>Move In / Move Out</h2>
+    <p>Full-property cleaning ideal for transitions.</p>
+
+    <h2>Add-Ons</h2>
+    <ul>
+        <li>$60 Refrigerator Clean</li>
+        <li>$60 Oven Clean</li>
+    </ul>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book a Cleaning | Shine Spot Cleaning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><h1>Book a Cleaning</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="quote.html">Request Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="join.html">Join Our Team</a>
+</nav>
+
+<section>
+<form action="thankyou.html">
+    <label>Name</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Phone</label>
+    <input type="text" required>
+
+    <label>Service Type</label>
+    <select>
+        <option>Recurring Maintenance Clean</option>
+        <option>Deep Clean</option>
+        <option>Move In / Move Out Clean</option>
+        <option>Add-On: Fridge</option>
+        <option>Add-On: Oven</option>
+    </select>
+
+    <label>Preferred Date</label>
+    <input type="date">
+
+    <label>Notes</label>
+    <textarea></textarea>
+
+    <input type="submit" value="Book Now">
+</form>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Request a Quote | Shine Spot Cleaning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><h1>Request a Quote</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="quote.html">Request Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="join.html">Join Our Team</a>
+</nav>
+
+<section>
+<form action="thankyou.html">
+
+    <label>Square Footage</label>
+    <input type="number">
+
+    <label>Bedrooms</label>
+    <input type="number">
+
+    <label>Bathrooms</label>
+    <input type="number">
+
+    <label>Number of Pets</label>
+    <input type="number">
+
+    <label>Dirt Level</label>
+    <select>
+        <option>Light</option>
+        <option>Medium</option>
+        <option>Heavy</option>
+    </select>
+
+    <label>Upload Photos</label>
+    <input type="file" multiple>
+
+    <label>Address</label>
+    <input type="text">
+
+    <input type="submit" value="Request Quote">
+</form>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact | Shine Spot Cleaning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><h1>Contact Us</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="quote.html">Request Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="join.html">Join Our Team</a>
+</nav>
+
+<section>
+    <p><strong>Phone:</strong> 870-830-4203</p>
+    <p><strong>Email:</strong> shinespotcleaning11@gmail.com</p>
+
+    <h3>Send a Message</h3>
+    <form action="thankyou.html">
+
+        <label>Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Message</label>
+        <textarea></textarea>
+
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Join Our Team | Shine Spot Cleaning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><h1>Employment Application</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="booking.html">Booking</a>
+    <a href="quote.html">Request Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="join.html">Join Our Team</a>
+</nav>
+
+<section>
+<form action="thankyou.html">
+
+    <label>Name</label>
+    <input type="text">
+
+    <label>Email</label>
+    <input type="email">
+
+    <label>Phone</label>
+    <input type="text">
+
+    <label>Address</label>
+    <input type="text">
+
+    <label>Work Experience</label>
+    <textarea></textarea>
+
+    <label>Upload Resume</label>
+    <input type="file">
+
+    <input type="submit" value="Apply Now">
+</form>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You | Shine Spot Cleaning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><h1>Thank You!</h1></header>
+
+<section>
+    <p>Your submission has been received. We will contact you shortly!</p>
+    <a href="index.html"><button>Return Home</button></a>
+</section>
+
+</body>
+</html>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+}
+
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: gold;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #ccc;
+}
+
+button, input[type="submit"] {
+    background: gold;
+    padding: 12px 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #d4af37;
+}
